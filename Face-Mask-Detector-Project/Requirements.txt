@@ -1,0 +1,6 @@
+scikit-learn: 1.7.2
+matplotlib: 3.10.1
+OpenCV: 5.1.0
+NumPy: 2.2.3
+imutils: 0.5.4
+Tensorflow: 2.22.0
